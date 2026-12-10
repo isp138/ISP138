@@ -260,10 +260,9 @@ Because this project operates in finance, accuracy, transparency and responsible
 
 | Course task | Status | Notes |
 |---|---|---|
-| Set up the first GitHub repository for the project | 🔄 In progress | Local Git repository initialised on branch `main`; remote `origin` set to `github.com/priyanshu131526/finance-agent-project`; first push pending |
+| Set up the first GitHub repository for the project | ✅ Done | Public repository `github.com/priyanshu131526/finance-agent-project` created, connected as `origin`, and first commit pushed to `main` |
 | Add a README markdown file to the project | ✅ Done | This file |
 | Research three possible finance-domain agent ideas | ✅ Initial research done | LoanGuard, PayRecon and ClaimWise (see Section 3) |
-| Write a 600-word individual reflection note | ⏳ Pending | Written personally by each team member, not as a group and not with AI |
 
 Other Session 1 work:
 
