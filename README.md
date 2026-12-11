@@ -260,7 +260,7 @@ Because this project operates in finance, accuracy, transparency and responsible
 
 | Course task | Status | Notes |
 |---|---|---|
-| Set up the first GitHub repository for the project | ✅ Done | Public repository `github.com/priyanshu131526/finance-agent-project` created, connected as `origin`, and first commit pushed to `main` |
+| Set up the first GitHub repository for the project | ✅ Done | Public repository created and first commit pushed to `main`; now at `github.com/isp138/ISP138` (renamed from `priyanshu131526/finance-agent-project`) |
 | Add a README markdown file to the project | ✅ Done | This file |
 | Research three possible finance-domain agent ideas | ✅ Initial research done | LoanGuard, PayRecon and ClaimWise (see Section 3) |
 
@@ -308,7 +308,7 @@ Other Session 1 work:
 The structure below is **planned**. Folders and files will be added as the project develops.
 
 ```text
-finance-agent-project/
+ISP138/
 ├── README.md          # Project overview (this file)
 ├── ideas.md           # Detailed notes on the candidate ideas
 ├── LOG.md             # Progress and decision log
