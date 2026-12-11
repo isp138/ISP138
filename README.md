@@ -321,3 +321,11 @@ finance-agent-project/
 ---
 
 *Project status: Initial research and ideation · Domain: Finance and Financial Services · Final project selection: end of Session 2 afternoon*
+
+---
+
+## Study Week To-Do
+
+- Finish the **LoanGuard** research notes
+- Review lecture slides for Session 2
+- Draft the outline for my reflection note
